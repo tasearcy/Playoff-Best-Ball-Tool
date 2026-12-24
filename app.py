@@ -14,9 +14,9 @@ import streamlit as st
 
 # ---------- Settings: change these for a new season ----------
 MARKETS = {  # column: list of Kalshi event tickers
-    "Playoff Berth": ["KXNFLPLAYOFF-27"],
-    "Bye": ["KXNFL1SEED-AFC26", "KXNFL1SEED-NFC26"],
-    "Conference Champion": ["KXNFLAFCCHAMP-27", "KXNFLNFCCHAMP-27"],
+    "playoffs": ["KXNFLPLAYOFF-27"],
+    "bye": ["KXNFL1SEED-AFC26", "KXNFL1SEED-NFC26"],
+    "conf champ": ["KXNFLAFCCHAMP-27", "KXNFLNFCCHAMP-27"],
 }
 SPOTS = {"Playoffs": 7, "Bye": 1, "Conf champ": 1}  # winners per conference
 REFRESH_SECONDS = 60
